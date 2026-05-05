@@ -1,0 +1,49 @@
+# Private / local-only
+/private/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+# Testing / type / build
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.whl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+
+# Large / regenerated data (notebook + pipeline outputs)
+/data/raw/
+/data/processed/
+
+# Legacy notebook-relative data paths (older notebook cwd)
+/notebooks/data/
+
+# Common heavy artifacts (GEO / Scanpy)
+*.h5ad
+*.tar
